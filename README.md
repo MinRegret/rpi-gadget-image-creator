@@ -1,35 +1,7 @@
-# Raspbery Pi USB Gadget Image Builder
+# Raspberry Pi USB gadget image builder
 
-A script to add USB Ethernet Gadget configuration to a standard Raspbian Lite SD Card image. 
-This should work with Raspberry Pi Zero, Zero W and 4.
+**Research archive.** This fork of [hardillb/rpi-gadget-image-creator](https://github.com/hardillb/rpi-gadget-image-creator) preserves the image builder used in the [DeLuca Lung experiments](https://github.com/MinRegret/deluca-lung).
 
-Currently only tested on Linux and with Docker Desktop + WSL on Windows 10, but should also run on OSx 
+The [build script](create-image) customized a Raspberry Pi OS image for USB networking. It assumes an older operating system and uses legacy access settings. Keep it for reference only. Do not deploy the resulting image on a network.
 
-
-## Requirements
-
- - Docker
- - expect
-
-## Install
-
-Clone the repo
-
-```
-git clone git@github.com:hardillb/rpi-gadget-image-creator.git
-```
-
-Copy the raspbian lite image into the `rpi-gadget-image-creator`  directory.
-
-## Running
-
-```
-./create-image 2019-09-26-raspbian-buster-lite.img
-```
-
-Once complete you can write the image file to a SD Card with any of the usual tools e.g. `dd` or `balena-etch`.
-You can find instructions on the Raspberry Pi website [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
-
-## TODO
-
-Look at repackaging everything into an extention to DockerPi so the whole thing runs in the container.
+[Project history](https://github.com/MinRegret/rpi-gadget-image-creator/commits/master/) · [License](LICENSE)
